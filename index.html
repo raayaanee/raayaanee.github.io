@@ -5,25 +5,24 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Rayan Maouche — Développeur Full Stack</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
+   <link rel="icon" type="image/jpg" href="image/pdp.JPG">
   <link href="https://fonts.googleapis.com/css2?family=Space+Mono:wght@400;700&family=Syne:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
-
   <div class="orb orb-1"></div>
   <div class="orb orb-2"></div>
 
- 
+  
   <nav>
     <a href="#hero" class="nav-logo">RM.dev</a>
     <ul class="nav-links">
-
       <li><a href="#about">À propos</a></li>
       <li><a href="#skills">Compétences</a></li>
       <li><a href="#projects">Projets</a></li>
       <li><a href="#contact">Contact</a></li>
     </ul>
-    <button class="nav-burger" id="navBurger" aria-label="Menu">
+    <button class="nav-burger" id="navBurger" aria-label="Menu" aria-expanded="false">
       <span></span><span></span><span></span>
     </button>
   </nav>
@@ -55,7 +54,7 @@
     <div class="hero-scroll">scroll</div>
   </section>
 
-  
+  <!-- ABOUT -->
   <section id="about">
     <div class="reveal">
       <div class="section-label">// 01. À propos</div>
@@ -75,15 +74,17 @@
           <b>performantes, utiles et impactantes</b>.
         </p>
         <p>
-          Curieux et ambitieux, je m'intéresse également à la <b>cybersécurité</b>
-          et aux systèmes innovants — un domaine que j'explore en parallèle de mes études.
+          Curieux et ambitieux, je m'intéresse également à la <b>cybersécurité</b>,
+          aux <b>API externes</b> et aux systèmes innovants. Au-delà du code,
+          je pratique aussi le <b>design graphique</b> et le <b>montage vidéo</b>.
         </p>
         <div class="about-badges">
           <span class="badge badge-cyan">Développement Web</span>
           <span class="badge badge-purple">Cybersécurité</span>
-          <span class="badge badge-blue">Systèmes Innovants</span>
-          <span class="badge badge-cyan">Freelance</span>
-          <span class="badge badge-purple">Open Source</span>
+          <span class="badge badge-blue">API &amp; Intégrations</span>
+          <span class="badge badge-cyan">Design Graphique</span>
+          <span class="badge badge-purple">Montage Vidéo</span>
+          <span class="badge badge-blue">Freelance</span>
         </div>
       </div>
       <div class="about-stats reveal">
@@ -96,7 +97,7 @@
           <span class="stat-label">Projets livrés</span>
         </div>
         <div class="stat-card">
-          <span class="stat-num">10+</span>
+          <span class="stat-num">12+</span>
           <span class="stat-label">Technologies</span>
         </div>
         <div class="stat-card">
@@ -111,10 +112,24 @@
   <section id="skills">
     <div class="reveal">
       <div class="section-label">// 02. Compétences</div>
-      <h2 class="section-title">Mon <span>stack</span> technique</h2>
+      <h2 class="section-title">Mon <span>stack</span> &amp; mes outils</h2>
       <div class="section-line"></div>
     </div>
     <div class="skills-grid">
+
+      <div class="skill-category reveal">
+        <span class="skill-cat-icon">💻</span>
+        <div class="skill-cat-title">Langages de programmation</div>
+        <div class="skill-tags">
+          <span class="skill-tag">Python</span>
+          <span class="skill-tag">JavaScript</span>
+          <span class="skill-tag">PHP</span>
+          <span class="skill-tag">Java</span>
+          <span class="skill-tag">C</span>
+          <span class="skill-tag">C++</span>
+        </div>
+      </div>
+
       <div class="skill-category reveal">
         <span class="skill-cat-icon">🌐</span>
         <div class="skill-cat-title">Frontend</div>
@@ -122,18 +137,22 @@
           <span class="skill-tag">HTML5</span>
           <span class="skill-tag">CSS3</span>
           <span class="skill-tag">JavaScript</span>
+          <span class="skill-tag">Design Responsive</span>
         </div>
       </div>
+
       <div class="skill-category reveal">
         <span class="skill-cat-icon">⚙️</span>
         <div class="skill-cat-title">Backend &amp; Frameworks</div>
         <div class="skill-tags">
           <span class="skill-tag">Node.js</span>
           <span class="skill-tag">Django</span>
-          <span class="skill-tag">Python</span>
-          <span class="skill-tag">Java</span>
+          <span class="skill-tag">PHP</span>
+          <span class="skill-tag">API REST</span>
+          <span class="skill-tag">API Externes</span>
         </div>
       </div>
+
       <div class="skill-category reveal">
         <span class="skill-cat-icon">🗄️</span>
         <div class="skill-cat-title">Bases de données</div>
@@ -141,15 +160,7 @@
           <span class="skill-tag">MySQL</span>
         </div>
       </div>
-      <div class="skill-category reveal">
-        <span class="skill-cat-icon">💻</span>
-        <div class="skill-cat-title">Langages système</div>
-        <div class="skill-tags">
-          <span class="skill-tag">C</span>
-          <span class="skill-tag">C++</span>
-          <span class="skill-tag">Java</span>
-        </div>
-      </div>
+
       <div class="skill-category reveal">
         <span class="skill-cat-icon">🔒</span>
         <div class="skill-cat-title">Cybersécurité</div>
@@ -159,9 +170,10 @@
           <span class="skill-tag">Réseaux</span>
         </div>
       </div>
+
       <div class="skill-category reveal">
         <span class="skill-cat-icon">🛠️</span>
-        <div class="skill-cat-title">Outils</div>
+        <div class="skill-cat-title">Outils Dev</div>
         <div class="skill-tags">
           <span class="skill-tag">Git</span>
           <span class="skill-tag">GitHub</span>
@@ -169,6 +181,31 @@
           <span class="skill-tag">VS Code</span>
         </div>
       </div>
+
+      <div class="skill-category reveal">
+        <span class="skill-cat-icon">📊</span>
+        <div class="skill-cat-title">Bureautique &amp; Productivité</div>
+        <div class="skill-tags">
+          <span class="skill-tag">Microsoft Excel</span>
+          <span class="skill-tag">Microsoft Word</span>
+          <span class="skill-tag">PowerPoint</span>
+          <span class="skill-tag">Google Sheets</span>
+          <span class="skill-tag">Notion</span>
+        </div>
+      </div>
+
+      <div class="skill-category reveal">
+        <span class="skill-cat-icon">🎨</span>
+        <div class="skill-cat-title">Design &amp; Créativité</div>
+        <div class="skill-tags">
+          <span class="skill-tag">Design Graphique</span>
+          <span class="skill-tag">Montage Vidéo</span>
+          <span class="skill-tag">Canva</span>
+          <span class="skill-tag">Figma</span>
+          <span class="skill-tag">CapCut</span>
+        </div>
+      </div>
+
     </div>
   </section>
 
@@ -181,15 +218,15 @@
     </div>
     <div class="projects-grid">
 
-
+      
       <div class="project-card project-featured reveal">
         <div class="project-featured-content">
-          <div class="project-featured-label">★ Projet principal</div>
+          <div class="project-featured-label">★ Projet principal · En ligne</div>
           <h3 class="project-title">Hewes Béjaïa — Agence Touristique</h3>
           <p class="project-desc">
             Application web complète pour une agence touristique à Béjaïa, développée
-            en tant que partenaire principal. Présentation des offres, réservations en ligne,
-            et interface de gestion administrative pour suivre les clients et les voyages.
+            en tant que <b>partenaire principal</b>. Présentation des offres, réservations
+            en ligne, et interface de gestion administrative.
           </p>
           <div class="project-stack">
             <span class="stack-tag">HTML</span>
@@ -198,16 +235,23 @@
             <span class="stack-tag">Node.js</span>
             <span class="stack-tag">MySQL</span>
           </div>
-          <a href="https://github.com/raayaanee" target="_blank" rel="noopener" class="project-btn">
-            Voir sur GitHub ↗
-          </a>
+          <div class="project-links">
+            <a href="https://hewesbejaia.iceiy.com/" target="_blank" rel="noopener" class="project-btn project-btn-live">
+              <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+              Voir le site live ↗
+            </a>
+            <a href="https://github.com/raayaanee" target="_blank" rel="noopener" class="project-btn">
+              GitHub ↗
+            </a>
+          </div>
         </div>
         <div class="project-visual">
           <div class="project-visual-code">
-            <div class="code-line"><span class="code-kw">const</span> <span class="code-fn">agency</span> = {</div>
-            <div class="code-line">&nbsp;&nbsp;name: <span class="code-str">"Hewes Béjaïa"</span>,</div>
-            <div class="code-line">&nbsp;&nbsp;type: <span class="code-str">"Tourisme"</span>,</div>
-            <div class="code-line">&nbsp;&nbsp;status: <span class="code-live">"live ✓"</span></div>
+            <div class="code-line"><span class="code-kw">const</span>&nbsp;<span class="code-fn">agency</span>&nbsp;= {</div>
+            <div class="code-line">&nbsp;&nbsp;name:&nbsp;<span class="code-str">"Hewes Béjaïa"</span>,</div>
+            <div class="code-line">&nbsp;&nbsp;type:&nbsp;<span class="code-str">"Tourisme"</span>,</div>
+            <div class="code-line">&nbsp;&nbsp;url:&nbsp;<span class="code-str">"hewesbejaia.iceiy.com"</span>,</div>
+            <div class="code-line">&nbsp;&nbsp;status:&nbsp;<span class="code-live">"live ✓"</span></div>
             <div class="code-line">};</div>
             <div class="code-line">&nbsp;</div>
             <div class="code-line"><span class="code-cm">// Partenaire principal</span></div>
@@ -221,20 +265,24 @@
         <h3 class="project-title">Gestion de Stock</h3>
         <p class="project-desc">
           Application web de gestion de stock pour optimiser l'organisation et la performance
-          des entreprises. Suivi des inventaires, alertes de rupture, et tableaux de bord.
+          des entreprises. Suivi des inventaires, alertes de rupture, et tableaux de bord analytiques.
         </p>
         <div class="project-stack">
-          <span class="stack-tag">Django</span>
-          <span class="stack-tag">Python</span>
+      
+          <span class="stack-tag">Html</span>
+          <span class="stack-tag">Css</span>
+          <span class="stack-tag">PHP</span>
           <span class="stack-tag">MySQL</span>
           <span class="stack-tag">JavaScript</span>
         </div>
-        <a href="https://github.com/raayaanee" target="_blank" rel="noopener" class="project-btn">
-          Voir sur GitHub ↗
-        </a>
+        <div class="project-links">
+          <a href="https://github.com/raayaanee" target="_blank" rel="noopener" class="project-btn">
+            Voir sur GitHub ↗
+          </a>
+        </div>
       </div>
 
-      
+      <!-- Soon -->
       <div class="project-card project-soon reveal">
         <div class="project-num">Projet 03</div>
         <h3 class="project-title">Prochain projet...</h3>
@@ -244,14 +292,14 @@
         </p>
         <div class="project-stack">
           <span class="stack-tag">En cours</span>
-          <span class="stack-tag">2025</span>
+          <span class="stack-tag">bientôt</span>
         </div>
       </div>
 
     </div>
   </section>
 
-  
+ 
   <section id="contact">
     <div class="reveal">
       <div class="section-label">// 04. Contact</div>
@@ -265,7 +313,7 @@
           envie d'échanger sur la tech ? Je suis toujours prêt à apprendre, collaborer et innover.
         </p>
         <div class="contact-links">
-          <a href="mailto:rayanmaouche275@gmail.com" class="contact-link" id="contactEmailLink">
+          <a href="#" class="contact-link" id="contactEmailLink">
             <div class="contact-link-icon">✉</div>
             <div>
               <div class="contact-link-label">Email</div>
@@ -283,13 +331,12 @@
             <div class="contact-link-icon">in</div>
             <div>
               <div class="contact-link-label">LinkedIn</div>
-              <div class="contact-link-value">linkedin.com/in/rayane-maouche-9243b93bb</div>
+              <div class="contact-link-value">linkedin.com/in/rayane-maouche</div>
             </div>
           </a>
         </div>
       </div>
 
-      
       <form
         id="contactForm"
         class="contact-form reveal"
@@ -316,7 +363,7 @@
           ✓ Message envoyé ! Je vous réponds très vite.
         </div>
         <div id="formError" class="form-error hidden">
-          ✗ Erreur d'envoi. Vérifie ton Form ID Formspree.
+          ✗ Erreur d'envoi. Réessayez ou contactez-moi par email.
         </div>
       </form>
     </div>
